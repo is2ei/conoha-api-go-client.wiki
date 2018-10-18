@@ -1,5 +1,6 @@
-## API document
-[ConoHa API Documantation](https://www.conoha.jp/docs/)
+## Official document
+[ConoHa API Documantation](https://www.conoha.jp/docs/)  
+[FAQ | API](https://www.conoha.jp/faq/api/)
 
 ## ConoHa API client examples
 [hironobu-s/vagrant-conoha](https://github.com/hironobu-s/vagrant-conoha)  
