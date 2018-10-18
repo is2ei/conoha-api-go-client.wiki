@@ -6,7 +6,7 @@
 [miyabisun/conoha-cli](https://github.com/miyabisun/conoha-cli)  
 
 ## Golang API client examples
- 
+[plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
 
 
 ## Articles about ConoHa API
