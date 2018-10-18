@@ -1,3 +1,6 @@
+## API document
+[ConoHa API Documantation](https://www.conoha.jp/docs/)
+
 ## Golang API client examples
 
 ## Articles about ConoHa API
