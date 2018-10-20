@@ -8,6 +8,7 @@
 
 ## Golang API client examples
 [plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
+[openstack/golang-client](https://github.com/openstack/golang-client)  
 
 ## Golang CLI 
 [spf13/cobra](https://github.com/spf13/cobra)  
