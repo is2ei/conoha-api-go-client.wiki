@@ -2,9 +2,9 @@
 
 ## Identity API v2.0
 
-- [ ] [バージョン情報取得](https://www.conoha.jp/docs/identity-get_version_list.html) `$ conoha identity versions`
-- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/identity-get_version_detail.html) `$ conoha identity version`
-- [ ] [トークン発行](https://www.conoha.jp/docs/identity-post_tokens.html) `$ conoha token`
+- [x] [バージョン情報取得](https://www.conoha.jp/docs/identity-get_version_list.html) `$ conoha identity versions`
+- [x] [バージョン情報詳細取得](https://www.conoha.jp/docs/identity-get_version_detail.html) `$ conoha identity version`
+- [x] [トークン発行](https://www.conoha.jp/docs/identity-post_tokens.html) `$ conoha token`
 
 ## Account(Billing) API v1
 
