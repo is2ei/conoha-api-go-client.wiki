@@ -86,7 +86,7 @@
 
 ## Block Storage API v2
 
-- [ ] バージョン情報取得
+- [ ] [バージョン情報取得](https://www.conoha.jp/docs/cinder-get_version_list.html)
 - [ ] バージョン情報詳細取得
 - [ ] ボリュームタイプ一覧取得
 - [ ] ボリュームタイプ取得（アイテム指定)
