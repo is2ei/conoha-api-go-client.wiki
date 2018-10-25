@@ -10,7 +10,7 @@
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/account-get_version_list.html)
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/account-get_version_detail.html)
-- [ ] アイテム一覧の取得 
+- [ ] [アイテム一覧の取得](https://www.conoha.jp/docs/account-order-item-list.html) 
 - [ ] アイテム詳細取得(アイテム指定) 
 - [ ] 入金履歴取得
 - [ ] 入金サマリー取得 
