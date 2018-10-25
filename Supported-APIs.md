@@ -25,7 +25,7 @@
 ## Compute API v2
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/compute-get_version_list.html)
-- [ ] バージョン情報詳細取得 
+- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/compute-get_version_detail.html)
 - [ ] VMプラン一覧取得
 - [ ] VMプラン詳細取得
 - [ ] VMプラン詳細取得(アイテム指定) 
