@@ -100,7 +100,7 @@
 
 ## Image API v2
 
-- [ ] バージョン情報取得
+- [ ] [バージョン情報取得](https://www.conoha.jp/docs/image-get_version_list.html)
 - [ ] イメージ一覧取得(Glance) 
 - [ ] イメージ詳細取得(アイテム指定)(glance)
 - [ ] イメージコンテナのスキーマ情報取得
