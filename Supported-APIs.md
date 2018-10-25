@@ -4,7 +4,7 @@
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/identity-get_version_list.html) `$ conoha identity versions`
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/identity-get_version_detail.html)
-- [ ] [トークン発行](https://www.conoha.jp/docs/identity-post_tokens.html) 
+- [ ] [トークン発行](https://www.conoha.jp/docs/identity-post_tokens.html) `$ conoha token`
 
 ## Account(Billing) API v1
 
