@@ -19,7 +19,7 @@
 - [ ] [告知一覧取得](https://www.conoha.jp/docs/account-informations-list.html)
 - [ ] [告知詳細取得(アイテム指定)](https://www.conoha.jp/docs/account-informations-detail-specified.html) 
 - [ ] [告知既読・未読変更](https://www.conoha.jp/docs/account-informations-marking.html) 
-- [ ] Object Storage 利用状況グラフ(リクエスト数) 
+- [ ] [Object Storage 利用状況グラフ(リクエスト数)](https://www.conoha.jp/docs/account-get_objectstorage_request_rrd.html) 
 - [ ] Object Storage 利用状況グラフ(使用容量数) 
 
 ## Compute API v2
