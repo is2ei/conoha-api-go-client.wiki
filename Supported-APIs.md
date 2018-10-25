@@ -184,7 +184,7 @@
 ## Database API v1
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/paas-database-get-version-list.html)
-- [ ] バージョン情報詳細取得 
+- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/paas-database-get-version-detail.html)
 - [ ] サービス作成
 - [ ] サービス一覧取得
 - [ ] サービス情報取得 
