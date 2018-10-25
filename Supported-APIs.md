@@ -212,7 +212,7 @@
 
 ## DNS API v1.0
 
-- [ ] バージョン情報取得
+- [ ] [バージョン情報取得](https://www.conoha.jp/docs/paas-dns-get-version-list.html)
 - [ ] ドメインホスティング情報表示
 - [ ] ドメイン一覧表示
 - [ ] ドメイン作成
