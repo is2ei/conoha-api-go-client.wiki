@@ -9,7 +9,7 @@
 ## Account(Billing) API v1
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/account-get_version_list.html)
-- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/account-get_version_detail.html)
+- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/account-get_version_detail.html) `$ conoha account version`
 - [ ] [アイテム一覧の取得](https://www.conoha.jp/docs/account-order-item-list.html) 
 - [ ] [アイテム詳細取得(アイテム指定)](https://www.conoha.jp/docs/account-order-item-detail-specified.html)
 - [ ] [入金履歴取得](https://www.conoha.jp/docs/account-payment-histories.html)
