@@ -114,8 +114,8 @@
 
 ## Network API v2.0
 
-- [ ] [バージョン情報取得](https://www.conoha.jp/docs/neutron-get_version_list.html)
-- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/neutron-get_version_detail.html)
+- [ ] [バージョン情報取得](https://www.conoha.jp/docs/neutron-get_version_list.html) `$ conoha network versions`
+- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/neutron-get_version_detail.html) `$ conoha network version`
 - [ ] ネットワーク一覧取得
 - [ ] ネットワーク詳細取得
 - [ ] ネットワーク追加(ローカルネット用) 
