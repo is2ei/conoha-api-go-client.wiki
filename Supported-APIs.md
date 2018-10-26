@@ -183,8 +183,8 @@
 
 ## Database API v1
 
-- [ ] [バージョン情報取得](https://www.conoha.jp/docs/paas-database-get-version-list.html)
-- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/paas-database-get-version-detail.html)
+- [ ] [バージョン情報取得](https://www.conoha.jp/docs/paas-database-get-version-list.html) `$ conoha database versions`
+- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/paas-database-get-version-detail.html) `$ conoha database version`
 - [ ] サービス作成
 - [ ] サービス一覧取得
 - [ ] サービス情報取得 
