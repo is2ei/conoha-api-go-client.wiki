@@ -164,22 +164,22 @@
 
 ## ObjectStorage API v1
 
-- [ ] アカウント情報取得 
-- [ ] アカウントクォータ設定
-- [ ] コンテナ情報取得
-- [ ] コンテナ作成
-- [ ] コンテナ削除
-- [ ] オブジェクト情報取得
-- [ ] オブジェクトアップロード
-- [ ] オブジェクトダウンロード
-- [ ] オブジェクト複製
-- [ ] オブジェクト削除
-- [ ] dynamic large objects
-- [ ] static Large Object
-- [ ] object versioning
-- [ ] schedule objects for deletion
-- [ ] temporary url middleware 
-- [ ] web publishing 
+- [ ] [アカウント情報取得](https://www.conoha.jp/docs/swift-show_account_details_and_list_containers.html)
+- [ ] [アカウントクォータ設定](https://www.conoha.jp/docs/swift-set_account_quota.html)
+- [ ] [コンテナ情報取得](https://www.conoha.jp/docs/swift-show_container_details_and_list_objects.html)
+- [ ] [コンテナ作成](https://www.conoha.jp/docs/swift-create_container.html)
+- [ ] [コンテナ削除](https://www.conoha.jp/docs/swift-delete_container.html)
+- [ ] [オブジェクト情報取得](https://www.conoha.jp/docs/swift-get_object_content_and_metadata.html)
+- [ ] [オブジェクトアップロード](https://www.conoha.jp/docs/swift-object_upload.html)
+- [ ] [オブジェクトダウンロード](https://www.conoha.jp/docs/swift-object_download.html)
+- [ ] [オブジェクト複製](https://www.conoha.jp/docs/swift-copy_object.html)
+- [ ] [オブジェクト削除](https://www.conoha.jp/docs/swift-delete_object.html)
+- [ ] [dynamic large objects](https://www.conoha.jp/docs/swift-dlo.html)
+- [ ] [static Large Object](https://www.conoha.jp/docs/swift-slo.html)
+- [ ] [object versioning](https://www.conoha.jp/docs/swift-object-versioning.html)
+- [ ] [schedule objects for deletion](https://www.conoha.jp/docs/swift-schedule_objects_for_deletion.html)
+- [ ] [temporary url middleware](https://www.conoha.jp/docs/swift-temporary_url_middleware.html)
+- [ ] [web publishing](https://www.conoha.jp/docs/swift-web_publishing.html)
 
 ## Database API v1
 
