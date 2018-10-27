@@ -57,7 +57,7 @@
 - [ ] [キーペア詳細取得(アイテム指定)](https://www.conoha.jp/docs/compute-get_keypairs_detail_specified.html)
 - [ ] [キーペア追加](https://www.conoha.jp/docs/compute-add_keypair.html)
 - [ ] [キーペア削除](https://www.conoha.jp/docs/compute-delete_keypair.html)
-- [ ] [イメージ一覧取得(nova)](https://www.conoha.jp/docs/compute-get_images_list.html)
+- [ ] [イメージ一覧取得(nova)](https://www.conoha.jp/docs/compute-get_images_list.html) `$ conoha compute images`
 - [ ] [イメージ詳細取得](https://www.conoha.jp/docs/compute-get_images_detail.html)
 - [ ] [イメージ詳細取得(アイテム指定)(nova)](https://www.conoha.jp/docs/compute-get_images_detail_specified.html)
 - [ ] [アタッチ済みボリューム一覧](https://www.conoha.jp/docs/compute-get_volume_attachments.html)
