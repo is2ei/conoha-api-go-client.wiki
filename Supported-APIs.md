@@ -213,19 +213,19 @@
 ## DNS API v1.0
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/paas-dns-get-version-list.html) `$ conoha dns versions`
-- [ ] ドメインホスティング情報表示
-- [ ] ドメイン一覧表示
-- [ ] ドメイン作成
-- [ ] ドメイン削除
-- [ ] ドメイン情報表示
-- [ ] ドメイン更新
-- [ ] レコード一覧取得
-- [ ] レコード作成
-- [ ] レコード削除
-- [ ] レコード情報表示 
-- [ ] レコード更新
-- [ ] ゾーンファイルインポート
-- [ ] ゾーンファイルエクスポート
+- [ ] [ドメインホスティング情報表示](https://www.conoha.jp/docs/paas-dns-get-servers-hosting-a-domain.html)
+- [ ] [ドメイン一覧表示](https://www.conoha.jp/docs/paas-dns-create-domain.html)
+- [ ] [ドメイン作成](https://www.conoha.jp/docs/paas-dns-create-domain.html)
+- [ ] [ドメイン削除](https://www.conoha.jp/docs/paas-dns-delete-a-domain.html)
+- [ ] [ドメイン情報表示](https://www.conoha.jp/docs/paas-dns-get-a-domain.html)
+- [ ] [ドメイン更新](https://www.conoha.jp/docs/paas-dns-update-a-domain.html)
+- [ ] [レコード一覧取得](https://www.conoha.jp/docs/paas-dns-list-records-in-a-domain.html)
+- [ ] [レコード作成](https://www.conoha.jp/docs/paas-dns-create-record.html)
+- [ ] [レコード削除](https://www.conoha.jp/docs/paas-dns-delete-a-record.html)
+- [ ] [レコード情報表示](https://www.conoha.jp/docs/paas-dns-get-a-record.html)
+- [ ] [レコード更新](https://www.conoha.jp/docs/paas-dns-update-a-record.html)
+- [ ] [ゾーンファイルインポート](https://www.conoha.jp/docs/paas-dns-import-zone.html)
+- [ ] [ゾーンファイルエクスポート](https://www.conoha.jp/docs/paas-dns-export-zone.html)
 
 ## Mail API v1.0
 
