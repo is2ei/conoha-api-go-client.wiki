@@ -185,30 +185,30 @@
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/paas-database-get-version-list.html) `$ conoha database versions`
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/paas-database-get-version-detail.html) `$ conoha database version`
-- [ ] サービス作成
-- [ ] サービス一覧取得
-- [ ] サービス情報取得 
-- [ ] サービス更新
-- [ ] サービス削除
-- [ ] サービスメタデータ更新
-- [ ] データベース上限値取得
-- [ ] データベース上限値変更
-- [ ] バックアップ有効無効 
-- [ ] データベース作成 
-- [ ] データベース一覧取得
-- [ ] データベース情報取得
-- [ ] データベース更新
-- [ ] データベース削除
-- [ ] データベース権限作成
-- [ ] データベース権限一覧取得 
-- [ ] データベース権限削除
-- [ ] バックアップ一覧
-- [ ] リストア
-- [ ] アカウント作成
-- [ ] アカウント一覧取得
-- [ ] アカウント情報取得
-- [ ] アカウント更新
-- [ ] アカウント削除
+- [ ] [サービス作成](https://www.conoha.jp/docs/paas-database-create-database-service.html)
+- [ ] [サービス一覧取得](https://www.conoha.jp/docs/paas-database-list-database-service.html)
+- [ ] [サービス情報取得](https://www.conoha.jp/docs/paas-database-get-database-service.html)
+- [ ] [サービス更新](https://www.conoha.jp/docs/paas-database-update-database-service.html)
+- [ ] [サービス削除](https://www.conoha.jp/docs/paas-database-delete-database-service.html)
+- [ ] [サービスメタデータ更新](https://www.conoha.jp/docs/paas-database-update-database-service-metadata.html)
+- [ ] [データベース上限値取得](https://www.conoha.jp/docs/paas-database-get-database-quotas.html)
+- [ ] [データベース上限値変更](https://www.conoha.jp/docs/paas-database-update-database-quotas.html)
+- [ ] [バックアップ有効無効](https://www.conoha.jp/docs/paas-database-create-database-backup.html) 
+- [ ] [データベース作成](https://www.conoha.jp/docs/paas-database-create-database.html)
+- [ ] [データベース一覧取得](https://www.conoha.jp/docs/paas-database-list-database.html)
+- [ ] [データベース情報取得](https://www.conoha.jp/docs/paas-database-get-database.html)
+- [ ] [データベース更新](https://www.conoha.jp/docs/paas-database-update-database.html)
+- [ ] [データベース削除](https://www.conoha.jp/docs/paas-database-delete-databases.html)
+- [ ] [データベース権限作成](https://www.conoha.jp/docs/paas-database-create-grant.html)
+- [ ] [データベース権限一覧取得](https://www.conoha.jp/docs/paas-database-list-grant.html) 
+- [ ] [データベース権限削除](https://www.conoha.jp/docs/paas-database-delete-grant.html)
+- [ ] [バックアップ一覧](https://www.conoha.jp/docs/paas-database-list-database-backup.html)
+- [ ] [リストア](https://www.conoha.jp/docs/paas-database-restore-database-backup.html)
+- [ ] [アカウント作成](https://www.conoha.jp/docs/paas-database-create-database-account.html)
+- [ ] [アカウント一覧取得](https://www.conoha.jp/docs/paas-database-list-database-account.html)
+- [ ] [アカウント情報取得](https://www.conoha.jp/docs/paas-database-get-database-account.html)
+- [ ] [アカウント更新](https://www.conoha.jp/docs/paas-database-update-database-account.html)
+- [ ] [アカウント削除](https://www.conoha.jp/docs/paas-database-delete-database-account.html)
 
 ## DNS API v1.0
 
