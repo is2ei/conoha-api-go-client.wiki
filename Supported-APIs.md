@@ -26,16 +26,16 @@
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/compute-get_version_list.html) `$ conoha compute version`
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/compute-get_version_detail.html) `$ conoha compute versions`
-- [ ] VMプラン一覧取得
-- [ ] VMプラン詳細取得
-- [ ] VMプラン詳細取得(アイテム指定) 
-- [ ] VM一覧取得
-- [ ] VM一覧詳細取得 
-- [ ] VM詳細取得（アイテム指定) 
-- [ ] VM追加 
-- [ ] VM削除
-- [ ] VM起動
-- [ ] VM再起動
+- [ ] [VMプラン一覧取得](https://www.conoha.jp/docs/compute-get_flavors_list.html)
+- [ ] [VMプラン詳細取得](https://www.conoha.jp/docs/compute-get_flavors_detail.html)
+- [ ] [VMプラン詳細取得(アイテム指定)](https://www.conoha.jp/docs/compute-get_flavors_detail_specified.html)
+- [ ] [VM一覧取得](https://www.conoha.jp/docs/compute-get_vms_list.html)
+- [ ] [VM一覧詳細取得](https://www.conoha.jp/docs/compute-get_vms_detail.html) 
+- [ ] [VM詳細取得（アイテム指定)](https://www.conoha.jp/docs/compute-get_vms_detail_specified.html)
+- [ ] [VM追加](https://www.conoha.jp/docs/compute-create_vm.html)
+- [ ] [VM削除](https://www.conoha.jp/docs/compute-delete_vm.html)
+- [ ] [VM起動](https://www.conoha.jp/docs/compute-power_on_vm.html)
+- [ ] [VM再起動](https://www.conoha.jp/docs/compute-reboot_vm.html)
 - [ ] VM強制停止
 - [ ] VM通常停止
 - [ ] OS再インストール
