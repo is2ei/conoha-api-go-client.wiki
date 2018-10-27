@@ -101,16 +101,16 @@
 ## Image API v2
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/image-get_version_list.html) `$ conoha image versions`
-- [ ] イメージ一覧取得(Glance) 
-- [ ] イメージ詳細取得(アイテム指定)(glance)
-- [ ] イメージコンテナのスキーマ情報取得
-- [ ] イメージのスキーマ情報取得
-- [ ] イメージメンバーコンテナのスキーマ情報取得
-- [ ] イメージメンバーのスキーマ情報取得
-- [ ] イメージメンバー一覧取得
-- [ ] イメージ削除
-- [ ] イメージ保存容量制限
-- [ ] イメージ保存容量制限情報取得
+- [ ] [イメージ一覧取得(Glance)](https://www.conoha.jp/docs/image-get_images_list.html)
+- [ ] [イメージ詳細取得(アイテム指定)(glance)](https://www.conoha.jp/docs/image-get_images_detail_specified.html)
+- [ ] [イメージコンテナのスキーマ情報取得](https://www.conoha.jp/docs/image-get_schemas_images_list.html)
+- [ ] [イメージのスキーマ情報取得](https://www.conoha.jp/docs/image-get_schemas_image_list.html)
+- [ ] [イメージメンバーコンテナのスキーマ情報取得](https://www.conoha.jp/docs/image-get_schemas_members_list.html)
+- [ ] [イメージメンバーのスキーマ情報取得](https://www.conoha.jp/docs/image-get_schemas_member_list.html)
+- [ ] [イメージメンバー一覧取得](https://www.conoha.jp/docs/image-get_members_list.html)
+- [ ] [イメージ削除](https://www.conoha.jp/docs/image-remove_image.html)
+- [ ] [イメージ保存容量制限](https://www.conoha.jp/docs/image-set_quota.html)
+- [ ] [イメージ保存容量制限情報取得](https://www.conoha.jp/docs/image-get_quota.html)
 
 ## Network API v2.0
 
