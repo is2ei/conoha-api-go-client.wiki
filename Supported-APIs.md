@@ -14,8 +14,8 @@
 - [ ] [アイテム詳細取得(アイテム指定)](https://www.conoha.jp/docs/account-order-item-detail-specified.html) `$ conoha account item`
 - [ ] [入金履歴取得](https://www.conoha.jp/docs/account-payment-histories.html) `$ conoha account payment-history`
 - [ ] [入金サマリー取得](https://www.conoha.jp/docs/account-payment-summary.html) `$ conoha account payment-summary`
-- [ ] [請求データ一覧取得](https://www.conoha.jp/docs/account-billing-invoices-list.html)
-- [ ] [請求データ明細取得(アイテム指定)](https://www.conoha.jp/docs/account-billing-invoices-detail-specified.html)
+- [ ] [請求データ一覧取得](https://www.conoha.jp/docs/account-billing-invoices-list.html) `$ conoha account invoices`
+- [ ] [請求データ明細取得(アイテム指定)](https://www.conoha.jp/docs/account-billing-invoices-detail-specified.html) `$ conoha account invoice`
 - [ ] [告知一覧取得](https://www.conoha.jp/docs/account-informations-list.html)
 - [ ] [告知詳細取得(アイテム指定)](https://www.conoha.jp/docs/account-informations-detail-specified.html) 
 - [ ] [告知既読・未読変更](https://www.conoha.jp/docs/account-informations-marking.html) 
