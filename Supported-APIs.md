@@ -88,15 +88,15 @@
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/cinder-get_version_list.html)
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/cinder-get_version_detail.html)
-- [ ] ボリュームタイプ一覧取得
-- [ ] ボリュームタイプ取得（アイテム指定)
-- [ ] ボリューム一覧取得
-- [ ] ボリューム詳細取得
-- [ ] ボリューム詳細取得（アイテム指定) 
-- [ ] ボリューム作成 
-- [ ] ボリューム作成（ソースボリューム指定）
-- [ ] ボリューム削除
-- [ ] ブロックディスクのイメージ保存
+- [ ] [ボリュームタイプ一覧取得](https://www.conoha.jp/docs/cinder-get_volume_types_list.html)
+- [ ] [ボリュームタイプ取得（アイテム指定)](https://www.conoha.jp/docs/cinder-get_volume_type_specified.html)
+- [ ] [ボリューム一覧取得](https://www.conoha.jp/docs/cinder-get_volumes_list.html)
+- [ ] [ボリューム詳細取得](https://www.conoha.jp/docs/cinder-get_volumes_detail.html)
+- [ ] [ボリューム詳細取得（アイテム指定)](https://www.conoha.jp/docs/cinder-get_volume_detail_specified.html)
+- [ ] [ボリューム作成](https://www.conoha.jp/docs/cinder-create_volume.html)
+- [ ] [ボリューム作成（ソースボリューム指定）](https://www.conoha.jp/docs/cinder-create_volume_specified.html)
+- [ ] [ボリューム削除](https://www.conoha.jp/docs/cinder-delete_volume.html)
+- [ ] [ブロックディスクのイメージ保存](https://www.conoha.jp/docs/cinder-save_volume.html)
 
 ## Image API v2
 
