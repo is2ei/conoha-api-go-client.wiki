@@ -66,23 +66,23 @@
 - [ ] [ボリュームデタッチ](https://www.conoha.jp/docs/compute-dettach_volume.html)
 - [ ] [アタッチ済みポート一覧取得](https://www.conoha.jp/docs/compute-get_attached_ports_list.html)
 - [ ] [アタッチ済みポート取得（アイテム指定)](https://www.conoha.jp/docs/)
-- [ ] ポートアタッチ 
-- [ ] ポートデタッチ
-- [ ] VMメタデータの更新（ネームタグの変更）
-- [ ] VMメタデータ取得
-- [ ] VMに紐づくアドレス一覧
-- [ ] VMに紐づくアドレス一覧(ネットワーク指定) 
-- [ ] VPS利用状況グラフ（CPU使用時間）
-- [ ] VPS利用状況グラフ（インターフェイストラフィック）
-- [ ] VPS利用状況グラフ（ディスクIO）
-- [ ] バックアップ一覧取得
-- [ ] バックアップ一覧取得(backup id 指定) 
-- [ ] バックアップの申し込み
-- [ ] バックアップの解約
-- [ ] ブートディスクバックアップのリストア
-- [ ] ブート・追加ディスクバックアップのイメージ保存
-- [ ] ISOイメージの一覧
-- [ ] ISOイメージダウンロード
+- [ ] [ポートアタッチ](https://www.conoha.jp/docs/compute-attach_port.html)
+- [ ] [ポートデタッチ](https://www.conoha.jp/docs/compute-dettach_port.html)
+- [ ] [VMメタデータの更新（ネームタグの変更）](https://www.conoha.jp/docs/compute-update_metadata.html)
+- [ ] [VMメタデータ取得](https://www.conoha.jp/docs/compute-get_server_metadata.html)
+- [ ] [VMに紐づくアドレス一覧](https://www.conoha.jp/docs/compute-get_server_addresses.html)
+- [ ] [VMに紐づくアドレス一覧(ネットワーク指定)](https://www.conoha.jp/docs/compute-get_server_addresses_by_network.html)
+- [ ] [VPS利用状況グラフ（CPU使用時間）](https://www.conoha.jp/docs/compute-get_cpu_utilization_graph.html)
+- [ ] [VPS利用状況グラフ（インターフェイストラフィック）](https://www.conoha.jp/docs/compute-get_interface_traffic_graph.html)
+- [ ] [VPS利用状況グラフ（ディスクIO）](https://www.conoha.jp/docs/compute-get_disk_io_graph.html)
+- [ ] [バックアップ一覧取得](https://www.conoha.jp/docs/backup-get_backup_list.html)
+- [ ] [バックアップ一覧取得(backup id 指定)](https://www.conoha.jp/docs/backup-get_backup_list_detailed.html)
+- [ ] [バックアップの申し込み](https://www.conoha.jp/docs/backup-start_backup.html)
+- [ ] [バックアップの解約](https://www.conoha.jp/docs/backup-end_backup.html)
+- [ ] [ブートディスクバックアップのリストア](https://www.conoha.jp/docs/backup-restore_backup.html)
+- [ ] [ブート・追加ディスクバックアップのイメージ保存](https://www.conoha.jp/docs/backup-backup_to_image_object.html)
+- [ ] [ISOイメージの一覧](https://www.conoha.jp/docs/compute-iso-list-show.html)
+- [ ] [ISOイメージダウンロード](https://www.conoha.jp/docs/compute-iso-download-add.html)
 
 ## Block Storage API v2
 
