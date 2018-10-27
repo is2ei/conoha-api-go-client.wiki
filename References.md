@@ -1,3 +1,5 @@
+These are references for developing conoha-api-go-client. Not for client itself!!
+
 ## Official document
 [ConoHa API Documantation](https://www.conoha.jp/docs/)  
 [FAQ | API](https://www.conoha.jp/faq/api/)  
