@@ -12,7 +12,7 @@
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/account-get_version_detail.html) `$ conoha account version`
 - [ ] [アイテム一覧の取得](https://www.conoha.jp/docs/account-order-item-list.html) `$ conoha account items`
 - [ ] [アイテム詳細取得(アイテム指定)](https://www.conoha.jp/docs/account-order-item-detail-specified.html) `$ conoha account item`
-- [ ] [入金履歴取得](https://www.conoha.jp/docs/account-payment-histories.html)
+- [ ] [入金履歴取得](https://www.conoha.jp/docs/account-payment-histories.html) `$ conoha account payment-history`
 - [ ] [入金サマリー取得](https://www.conoha.jp/docs/account-payment-summary.html)
 - [ ] [請求データ一覧取得](https://www.conoha.jp/docs/account-billing-invoices-list.html)
 - [ ] [請求データ明細取得(アイテム指定)](https://www.conoha.jp/docs/account-billing-invoices-detail-specified.html)
