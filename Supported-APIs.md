@@ -116,51 +116,51 @@
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/neutron-get_version_list.html) `$ conoha network versions`
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/neutron-get_version_detail.html) `$ conoha network version`
-- [ ] ネットワーク一覧取得
-- [ ] ネットワーク詳細取得
-- [ ] ネットワーク追加(ローカルネット用) 
-- [ ] ネットワーク削除
-- [ ] ポート一覧取得
-- [ ] ポート詳細取得
-- [ ] ポート追加
-- [ ] ポート更新
-- [ ] ポート削除
-- [ ] サブネット一覧取得
-- [ ] サブネット詳細取得
-- [ ] サブネットの払い出し(ローカルネット用) 
-- [ ] サブネットの払い出し(追加IP用) 
-- [ ] サブネットの払い出し(LB用) 
-- [ ] サブネットの削除
-- [ ] POOL一覧取得
-- [ ] POOL詳細取得
-- [ ] POOL追加（バランシング指定）
-- [ ] POOL更新(バランシング方式の変更)
-- [ ] POOL削除 
-- [ ] VIP一覧取得
-- [ ] VIP詳細取得
-- [ ] VIP作成
-- [ ] VIP削除
-- [ ] REAL（member）一覧取得
-- [ ] REAL（member）詳細取得 
-- [ ] REAL（member）追加
-- [ ] REAL(member)更新
-- [ ] REAL(member)削除
-- [ ] ヘルスモニタ一覧取得 
-- [ ] ヘルスモニタ詳細取得
-- [ ] ヘルスモニタ作成
-- [ ] ヘルスモニタ変更
-- [ ] ヘルスモニタ削除
-- [ ] ヘルスモニタの関連付け
-- [ ] ヘルスモニタの関連付け解除
-- [ ] セキュリティグループ一覧取得
-- [ ] セキュリティグループ詳細取得
-- [ ] セキュリティグループ作成
-- [ ] セキュリティグループ更新
-- [ ] セキュリティグループ削除
-- [ ] セキュリティグループ ルール一覧取得 
-- [ ] セキュリティグループ ルール詳細取得 
-- [ ] セキュリティグループ ルール作成
-- [ ] セキュリティグループ ルール削除
+- [ ] [ネットワーク一覧取得](https://www.conoha.jp/docs/neutron-get_networks_list.html)
+- [ ] [ネットワーク詳細取得](https://www.conoha.jp/docs/neutron-get_networks_detail_specified.html)
+- [ ] [ネットワーク追加(ローカルネット用)](https://www.conoha.jp/docs/neutron-add_network.html)
+- [ ] [ネットワーク削除](https://www.conoha.jp/docs/neutron-remove_network.html)
+- [ ] [ポート一覧取得](https://www.conoha.jp/docs/neutron-get_ports_list.html)
+- [ ] [ポート詳細取得](https://www.conoha.jp/docs/neutron-get_ports_detail_specified.html)
+- [ ] [ポート追加](https://www.conoha.jp/docs/neutron-add_port.html)
+- [ ] [ポート更新](https://www.conoha.jp/docs/neutron-update_port.html)
+- [ ] [ポート削除](https://www.conoha.jp/docs/neutron-remove_port.html)
+- [ ] [サブネット一覧取得](https://www.conoha.jp/docs/neutron-get_subnets_list.html)
+- [ ] [サブネット詳細取得](https://www.conoha.jp/docs/neutron-get_subnets_detail_specified.html)
+- [ ] [サブネットの払い出し(ローカルネット用)](https://www.conoha.jp/docs/neutron-add_subnet.html)
+- [ ] [サブネットの払い出し(追加IP用)](https://www.conoha.jp/docs/neutron-add_subnet_for_addip.html)
+- [ ] [サブネットの払い出し(LB用)](https://www.conoha.jp/docs/neutron-add_subnet_for_lb.html)
+- [ ] [サブネットの削除](https://www.conoha.jp/docs/neutron-remove_subnet.html)
+- [ ] [POOL一覧取得](https://www.conoha.jp/docs/neutron-get_pools_list.html)
+- [ ] [POOL詳細取得](https://www.conoha.jp/docs/neutron-get_pools_detail_specified.html)
+- [ ] [POOL追加（バランシング指定）](https://www.conoha.jp/docs/neutron-add_pool.html)
+- [ ] [POOL更新(バランシング方式の変更)](https://www.conoha.jp/docs/neutron-change_balancer_type.html)
+- [ ] [POOL削除](https://www.conoha.jp/docs/neutron-delete_pool.html)
+- [ ] [VIP一覧取得](https://www.conoha.jp/docs/neutron-get_vips_list.html)
+- [ ] [VIP詳細取得](https://www.conoha.jp/docs/neutron-get_vips_detail_specified.html)
+- [ ] [VIP作成](https://www.conoha.jp/docs/neutron-create_vip.html)
+- [ ] [VIP削除](https://www.conoha.jp/docs/neutron-remove_vip.html)
+- [ ] [REAL（member）一覧取得](https://www.conoha.jp/docs/neutron-get_members_list.html)
+- [ ] [REAL（member）詳細取得](https://www.conoha.jp/docs/neutron-get_members_detail_specified.html)
+- [ ] [REAL（member）追加](https://www.conoha.jp/docs/neutron-add_member.html)
+- [ ] [REAL(member)更新](https://www.conoha.jp/docs/neutron-update_member.html)
+- [ ] [REAL(member)削除](https://www.conoha.jp/docs/neutron-remove_member.html)
+- [ ] [ヘルスモニタ一覧取得](https://www.conoha.jp/docs/neutron-get_healthmonitors_list.html)
+- [ ] [ヘルスモニタ詳細取得](https://www.conoha.jp/docs/neutron-get_healthmonitors_detail_specified.html)
+- [ ] [ヘルスモニタ作成](https://www.conoha.jp/docs/neutron-create_health_monitor.html)
+- [ ] [ヘルスモニタ変更](https://www.conoha.jp/docs/neutron-change_health_monitor.html)
+- [ ] [ヘルスモニタ削除](https://www.conoha.jp/docs/neutron-delete_health_monitor.html)
+- [ ] [ヘルスモニタの関連付け](https://www.conoha.jp/docs/neutron-set_health_monitor_on_pool.html)
+- [ ] [ヘルスモニタの関連付け解除](https://www.conoha.jp/docs/neutron-deallocate_health_monitor.html)
+- [ ] [セキュリティグループ一覧取得](https://www.conoha.jp/docs/neutron-get_secgroups_list.html)
+- [ ] [セキュリティグループ詳細取得](https://www.conoha.jp/docs/neutron-get_secgroups_detail_specified.html)
+- [ ] [セキュリティグループ作成](https://www.conoha.jp/docs/neutron-create_secgroup.html)
+- [ ] [セキュリティグループ更新](https://www.conoha.jp/docs/neutron-update_secgroup.html)
+- [ ] [セキュリティグループ削除](https://www.conoha.jp/docs/neutron-delete_secgroup.html)
+- [ ] [セキュリティグループ ルール一覧取得](https://www.conoha.jp/docs/neutron-get_rules_on_secgroup.html)
+- [ ] [セキュリティグループ ルール詳細取得](https://www.conoha.jp/docs/neutron-get_rules_detail_specified.html)
+- [ ] [セキュリティグループ ルール作成](https://www.conoha.jp/docs/neutron-create_rule_on_secgroup.html)
+- [ ] [セキュリティグループ ルール削除](https://www.conoha.jp/docs/neutron-delete_rule_on_secgroup.html)
 
 ## ObjectStorage API v1
 
