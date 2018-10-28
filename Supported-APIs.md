@@ -26,7 +26,7 @@
 
 - [ ] [バージョン情報取得](https://www.conoha.jp/docs/compute-get_version_list.html) `$ conoha compute version`
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/compute-get_version_detail.html) `$ conoha compute versions`
-- [ ] [VMプラン一覧取得](https://www.conoha.jp/docs/compute-get_flavors_list.html)
+- [ ] [VMプラン一覧取得](https://www.conoha.jp/docs/compute-get_flavors_list.html) `$ conoha compute flavors`
 - [ ] [VMプラン詳細取得](https://www.conoha.jp/docs/compute-get_flavors_detail.html)
 - [ ] [VMプラン詳細取得(アイテム指定)](https://www.conoha.jp/docs/compute-get_flavors_detail_specified.html)
 - [ ] [VM一覧取得](https://www.conoha.jp/docs/compute-get_vms_list.html)
