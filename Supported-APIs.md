@@ -32,7 +32,7 @@
 - [ ] [VM一覧取得](https://www.conoha.jp/docs/compute-get_vms_list.html) `$ conoha compute servers`
 - [ ] [VM一覧詳細取得](https://www.conoha.jp/docs/compute-get_vms_detail.html) `$ conoha compute servers-detail`
 - [ ] [VM詳細取得（アイテム指定)](https://www.conoha.jp/docs/compute-get_vms_detail_specified.html)
-- [ ] [VM追加](https://www.conoha.jp/docs/compute-create_vm.html)
+- [ ] [VM追加](https://www.conoha.jp/docs/compute-create_vm.html) `$ conoha compute server add`
 - [ ] [VM削除](https://www.conoha.jp/docs/compute-delete_vm.html)
 - [ ] [VM起動](https://www.conoha.jp/docs/compute-power_on_vm.html)
 - [ ] [VM再起動](https://www.conoha.jp/docs/compute-reboot_vm.html)
