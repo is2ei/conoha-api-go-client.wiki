@@ -53,7 +53,7 @@
 - [ ] [ISOイメージの挿入（mount）](https://www.conoha.jp/docs/compute-insert_iso_image.html)
 - [ ] [ISOイメージの排出（unmount）](https://www.conoha.jp/docs/compute-eject_iso_image.html)
 - [ ] [セキュリティグループのサーバへの割り当て状態表示](https://www.conoha.jp/docs/compute-get_secgroups_status.html)
-- [ ] [キーペア一覧取得](https://www.conoha.jp/docs/compute-get_keypairs.html)
+- [ ] [キーペア一覧取得](https://www.conoha.jp/docs/compute-get_keypairs.html) `$ conoha compute keypairs`
 - [ ] [キーペア詳細取得(アイテム指定)](https://www.conoha.jp/docs/compute-get_keypairs_detail_specified.html)
 - [ ] [キーペア追加](https://www.conoha.jp/docs/compute-add_keypair.html)
 - [ ] [キーペア削除](https://www.conoha.jp/docs/compute-delete_keypair.html)
