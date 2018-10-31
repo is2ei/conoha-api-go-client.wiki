@@ -81,7 +81,7 @@
 - [ ] [バックアップの解約](https://www.conoha.jp/docs/backup-end_backup.html)
 - [ ] [ブートディスクバックアップのリストア](https://www.conoha.jp/docs/backup-restore_backup.html)
 - [ ] [ブート・追加ディスクバックアップのイメージ保存](https://www.conoha.jp/docs/backup-backup_to_image_object.html)
-- [ ] [ISOイメージの一覧](https://www.conoha.jp/docs/compute-iso-list-show.html)
+- [ ] [ISOイメージの一覧](https://www.conoha.jp/docs/compute-iso-list-show.html) `$ conoha compute iso-list`
 - [ ] [ISOイメージダウンロード](https://www.conoha.jp/docs/compute-iso-download-add.html)
 
 ## Block Storage API v2
