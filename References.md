@@ -17,8 +17,12 @@ These are references for developing conoha-api-go-client. Not for client itself!
 [spf13/cobra](https://github.com/spf13/cobra)  
 [urfave/cli](https://github.com/urfave/cli)  
 
-## Articles about ConoHa API
+## Articles about ConoHa API 
+
+### Blog
+[PrometheusでConoHa APIからメトリクスを取得してみる](https://trap.jp/post/334/)
+
+### Qiita
 [VagrantからConoHaを使う](https://qiita.com/hironobu_s/items/8422a427fd5571747196)  
 [[ConoHa API] ConoHaのAPIを使ってみる](https://qiita.com/OttyLab/items/f9d7ceafb98397ea0a34)  
-[conoha apiを使ってvpsを立てる](https://qiita.com/soramugi/items/59cdb3ae3239c789d8cb)  
-[PrometheusでConoHa APIからメトリクスを取得してみる](https://trap.jp/post/334/)
+[conoha apiを使ってvpsを立てる](https://qiita.com/soramugi/items/59cdb3ae3239c789d8cb) 
