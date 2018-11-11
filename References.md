@@ -37,7 +37,8 @@
 [GMO ConoHa 登録手順とログイン、APIトークンの取得まで](https://qiita.com/tukiyo3/items/2ea204a7f2f20b2e6df9)  
 
 - @hironobu_s
-  - [Go言語でConoHa VPS用のコマンドラインツールを作った](https://qiita.com/hironobu_s/items/87c928edc461eebdcaf5)  
-  - [ConoHaオブジェクトストレージのCLIツールを作ってみた](https://qiita.com/hironobu_s/items/ab5e8d19be03524282fc)  
+  - [Go言語でConoHa VPS用のコマンドラインツールを作った](https://qiita.com/hironobu_s/items/87c928edc461eebdcaf5)
+  - [ConoHaオブジェクトストレージのCLIツールを作ってみた](https://qiita.com/hironobu_s/items/ab5e8d19be03524282fc)
 - @OttyLab
-  - [[ConoHa API] ConoHaのAPIを使ってみる](https://qiita.com/OttyLab/items/f9d7ceafb98397ea0a34) 
+  - [[ConoHa API] ConoHaのAPIを使ってみる](https://qiita.com/OttyLab/items/f9d7ceafb98397ea0a34)
+  - [[ConoHa API] Java ScriptからConoHa APIを使う](https://qiita.com/OttyLab/items/067eafb62c90977cc09c)
