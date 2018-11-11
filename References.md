@@ -8,11 +8,11 @@
 
 ## ConoHa API client examples
 [hironobu-s/vagrant-conoha](https://github.com/hironobu-s/vagrant-conoha)  
-[miyabisun/conoha-cli](https://github.com/miyabisun/conoha-cli)  
 [hironobu-s/conoha-iso](https://github.com/hironobu-s/conoha-iso)  
 [hironobu-s/conoha-ojs](https://github.com/hironobu-s/conoha-ojs)  
 [hironobu-s/conoha-vps](https://github.com/hironobu-s/conoha-vps)  
 [hironobu-s/conoha-net](https://github.com/hironobu-s/conoha-net)  
+[miyabisun/conoha-cli](https://github.com/miyabisun/conoha-cli)  
 
 ## Golang API client examples
 [plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
