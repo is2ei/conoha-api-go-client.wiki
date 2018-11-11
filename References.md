@@ -31,7 +31,7 @@
 
 ### Qiita
 [VagrantからConoHaを使う](https://qiita.com/hironobu_s/items/8422a427fd5571747196)  
-[conoha apiを使ってvpsを立てる](https://qiita.com/soramugi/items/59cdb3ae3239c789d8cb) 
+[conoha apiを使ってvpsを立てる](https://qiita.com/soramugi/items/59cdb3ae3239c789d8cb)  
 [TerraformでConoHaのインスタンスを立ててみる](https://qiita.com/kaminchu/items/d0776c381213d54a3a69)  
 [ConohaのAPIを試してみる](https://qiita.com/kazufsaf@github/items/da714da79e7686d3b59d)  
 [GMO ConoHa 登録手順とログイン、APIトークンの取得まで](https://qiita.com/tukiyo3/items/2ea204a7f2f20b2e6df9)  
