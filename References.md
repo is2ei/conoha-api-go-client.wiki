@@ -40,6 +40,7 @@
 [ConoHa PHPからAPIでDNSドメインとレコードを追加](https://qiita.com/yubaxp/items/042597f8eb1716f352f4)  
 [ConoHaのサーバーにAPI経由でISOイメージをマウントする方法](https://qiita.com/wmx/items/d94a7200c7c63140c8ca)  
 [ConoHaオブジェクトストレージで公開コンテナを作成する](https://qiita.com/yubaxp/items/7d64740960a5aaf9785a)  
+[ConoHaのVPSにVPN接続するためのSecurity Groupを設定する方法](https://qiita.com/makisyu/items/4abedb5851057d20cedf)  
 
 - @hironobu_s
   - [Go言語でConoHa VPS用のコマンドラインツールを作った](https://qiita.com/hironobu_s/items/87c928edc461eebdcaf5)
