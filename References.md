@@ -43,6 +43,7 @@
 [ConoHaオブジェクトストレージで公開コンテナを作成する](https://qiita.com/yubaxp/items/7d64740960a5aaf9785a)  
 [ConoHaのVPSにVPN接続するためのSecurity Groupを設定する方法](https://qiita.com/makisyu/items/4abedb5851057d20cedf)  
 [ConoHaオブジェクトストレージをKeyCDNのオリジンサーバとして使う](https://qiita.com/tadOne/items/839e631e68843c9bf3eb)  
+[php-opencloudでConoHa APIを使う](https://qiita.com/hironobu_s/items/01c97f3e637f80ad7899)  
 
 - @hironobu_s
   - [Go言語でConoHa VPS用のコマンドラインツールを作った](https://qiita.com/hironobu_s/items/87c928edc461eebdcaf5)
