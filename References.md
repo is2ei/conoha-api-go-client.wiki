@@ -8,6 +8,7 @@ These are references for developing conoha-api-go-client. Not for client itself!
 ## ConoHa API client examples
 [hironobu-s/vagrant-conoha](https://github.com/hironobu-s/vagrant-conoha)  
 [miyabisun/conoha-cli](https://github.com/miyabisun/conoha-cli)  
+[sethvargo/go-fastly](https://github.com/sethvargo/go-fastly)  
 
 ## Golang API client examples
 [plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
