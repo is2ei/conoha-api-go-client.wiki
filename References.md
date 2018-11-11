@@ -56,6 +56,10 @@
   - [[ConoHa API] 設定画面、リロードボタンを追加する](https://qiita.com/OttyLab/items/38c121df780dd69ea7f7)
   - [[ConoHa API] 起動・停止機能の追加](https://qiita.com/OttyLab/items/d7a3f08c159023e299d0)
 
+### SlideShare
+[パブリッククラウドConoHaを使ってOpenStack APIを理解する](https://www.slideshare.net/hironobusaitoh/conohaopenstack-api)
+
+
 ## Misc
 
 [ConoHa Advent Calendar 2015](https://qiita.com/advent-calendar/2015/conoha)
