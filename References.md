@@ -45,4 +45,6 @@
   - [[ConoHa API] Java ScriptからConoHa APIを使う](https://qiita.com/OttyLab/items/067eafb62c90977cc09c)
   - [[ConoHa API] Java Scriptでサーバ一覧を取得する](https://qiita.com/OttyLab/items/28d4188b94c7a077874f)
   - [[ConoHa API] Java Scriptでサーバ一覧を取得する　その２](https://qiita.com/OttyLab/items/b0b267124b5b36123307)
-  - [[ConoHa API] Java Scriptでサーバ一覧を取得する　その３](https://qiita.com/OttyLab/items/803c9e1444ad32db5909)
+  - [[ConoHa API] Java Scriptでサーバ一覧を取得する　その３](https://qiita.com/OttyLab/items/803c9e1444ad32db5909) 
+  - [[ConoHa API] 設定画面、リロードボタンを追加する](https://qiita.com/OttyLab/items/38c121df780dd69ea7f7)
+  - [[ConoHa API] 起動・停止機能の追加](https://qiita.com/OttyLab/items/d7a3f08c159023e299d0)
