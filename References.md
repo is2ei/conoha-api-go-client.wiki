@@ -27,7 +27,8 @@
 ## Articles about ConoHa API 
 
 ### Blog
-[PrometheusでConoHa APIからメトリクスを取得してみる](https://trap.jp/post/334/)
+[PrometheusでConoHa APIからメトリクスを取得してみる](https://trap.jp/post/334/)  
+[ConoHa の API を使ってみる、ついでに、ISOイメージを使って Ubuntu Server 14.04 をインストールしてみる。](https://server-setting.info/blog/conoha-api-iso-ubuntu-server.html)  
 
 ### Qiita
 [VagrantからConoHaを使う](https://qiita.com/hironobu_s/items/8422a427fd5571747196)  
