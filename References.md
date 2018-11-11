@@ -51,6 +51,7 @@
 - @hironobu_s
   - [Go言語でConoHa VPS用のコマンドラインツールを作った](https://qiita.com/hironobu_s/items/87c928edc461eebdcaf5)
   - [ConoHaオブジェクトストレージのCLIツールを作ってみた](https://qiita.com/hironobu_s/items/ab5e8d19be03524282fc)
+  - [ConoHaでFloating IPを使う](https://qiita.com/hironobu_s/items/b64a3704df404cbc2d89)
 - @OttyLab
   - [[ConoHa API] ConoHaのAPIを使ってみる](https://qiita.com/OttyLab/items/f9d7ceafb98397ea0a34)
   - [[ConoHa API] Java ScriptからConoHa APIを使う](https://qiita.com/OttyLab/items/067eafb62c90977cc09c)
