@@ -1,4 +1,4 @@
-These are references for developing conoha-api-go-client. Not for client itself!!
+These are references for developing conoha-api-go-client. Not for using the client!!
 
 ## Official document
 [ConoHa API Documantation](https://www.conoha.jp/docs/)  
@@ -35,3 +35,4 @@ These are references for developing conoha-api-go-client. Not for client itself!
 [TerraformでConoHaのインスタンスを立ててみる](https://qiita.com/kaminchu/items/d0776c381213d54a3a69)  
 [ConoHaオブジェクトストレージのCLIツールを作ってみた](https://qiita.com/hironobu_s/items/ab5e8d19be03524282fc)  
 [Go言語でConoHa VPS用のコマンドラインツールを作った](https://qiita.com/hironobu_s/items/87c928edc461eebdcaf5)  
+[ConohaのAPIを試してみる](https://qiita.com/kazufsaf@github/items/da714da79e7686d3b59d)  
