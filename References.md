@@ -56,3 +56,8 @@
   - [[ConoHa API] 起動・停止機能の追加](https://qiita.com/OttyLab/items/d7a3f08c159023e299d0)
 
 ## Misc
+
+[ConoHa Advent Calendar 2015](https://qiita.com/advent-calendar/2015/conoha)
+[ConoHa Advent Calendar 2016](https://qiita.com/advent-calendar/2016/conoha)
+[ConoHa Advent Calendar 2017](https://qiita.com/advent-calendar/2017/conoha)
+[ConoHa Advent Calendar 2018](https://qiita.com/advent-calendar/2018/conoha)
