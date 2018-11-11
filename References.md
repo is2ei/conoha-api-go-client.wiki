@@ -37,6 +37,7 @@
 [GMO ConoHa 登録手順とログイン、APIトークンの取得まで](https://qiita.com/tukiyo3/items/2ea204a7f2f20b2e6df9)  
 [ConoHa API (v2.0) でRubyからAPIを叩きOSのイメージ一覧を取得する](https://qiita.com/AKB428/items/90fd9b0669dc15bb8725)  
 [ConoHa APIをRubyから呼ぶ](https://qiita.com/bellx2/items/fa2445a1280dccd76d69)
+[ConoHa PHPからAPIでDNSドメインとレコードを追加](https://qiita.com/yubaxp/items/042597f8eb1716f352f4)
 
 - @hironobu_s
   - [Go言語でConoHa VPS用のコマンドラインツールを作った](https://qiita.com/hironobu_s/items/87c928edc461eebdcaf5)
