@@ -47,6 +47,7 @@
 [ConoHa の メール API でアドレスの登録・一覧・削除をする。](https://qiita.com/ezaki/items/e7fe510b57b08170838b)  
 [ConoHaのVMでUbuntu 14.04を使ってs3qlでSwift Object Storageをマウントする](https://qiita.com/naoto_gohko/items/e8b662ae9e19fc1c859a)  
 [ConoHaのVPSにCoreOSをインストール](https://qiita.com/miyasakura_/items/4d81dc5fe6f9de0f0dd5)  
+[conoha オブジェクトストレージを利用した静的 画像/動画サイトの作成](https://qiita.com/hit/items/f6bb0c486134b8021027)  
 
 - @hironobu_s
   - [Go言語でConoHa VPS用のコマンドラインツールを作った](https://qiita.com/hironobu_s/items/87c928edc461eebdcaf5)
