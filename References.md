@@ -10,6 +10,7 @@ These are references for developing conoha-api-go-client. Not for client itself!
 [miyabisun/conoha-cli](https://github.com/miyabisun/conoha-cli)  
 [hironobu-s/conoha-iso](https://github.com/hironobu-s/conoha-iso)  
 [hironobu-s/conoha-ojs](https://github.com/hironobu-s/conoha-ojs)  
+[hironobu-s/conoha-vps](https://github.com/hironobu-s/conoha-vps)  
 
 ## Golang API client examples
 [plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
