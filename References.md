@@ -42,3 +42,4 @@
 - @OttyLab
   - [[ConoHa API] ConoHaのAPIを使ってみる](https://qiita.com/OttyLab/items/f9d7ceafb98397ea0a34)
   - [[ConoHa API] Java ScriptからConoHa APIを使う](https://qiita.com/OttyLab/items/067eafb62c90977cc09c)
+  - [[ConoHa API] Java Scriptでサーバ一覧を取得する](https://qiita.com/OttyLab/items/28d4188b94c7a077874f)
