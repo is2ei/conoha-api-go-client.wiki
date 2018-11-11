@@ -33,3 +33,4 @@ These are references for developing conoha-api-go-client. Not for client itself!
 [[ConoHa API] ConoHaのAPIを使ってみる](https://qiita.com/OttyLab/items/f9d7ceafb98397ea0a34)  
 [conoha apiを使ってvpsを立てる](https://qiita.com/soramugi/items/59cdb3ae3239c789d8cb) 
 [TerraformでConoHaのインスタンスを立ててみる](https://qiita.com/kaminchu/items/d0776c381213d54a3a69)
+[ConoHaオブジェクトストレージのCLIツールを作ってみた](https://qiita.com/hironobu_s/items/ab5e8d19be03524282fc)
