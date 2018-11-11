@@ -19,10 +19,12 @@
 [openstack/golang-client](https://github.com/openstack/golang-client)  
 [sethvargo/go-fastly](https://github.com/sethvargo/go-fastly)  
 
-
 ## Golang CLI 
 [spf13/cobra](https://github.com/spf13/cobra)  
 [urfave/cli](https://github.com/urfave/cli)  
+
+## Go Documentation
+[Godoc: documenting Go code](https://blog.golang.org/godoc-documenting-go-code)
 
 ## Articles about ConoHa API 
 
