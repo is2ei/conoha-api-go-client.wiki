@@ -31,6 +31,7 @@
 ### Blog
 [PrometheusでConoHa APIからメトリクスを取得してみる](https://trap.jp/post/334/)  
 [ConoHa の API を使ってみる、ついでに、ISOイメージを使って Ubuntu Server 14.04 をインストールしてみる。](https://server-setting.info/blog/conoha-api-iso-ubuntu-server.html)  
+[ConoHa を vagrant up](https://blog.kyanny.me/entry/2015/08/07/035110)  
 
 ### Qiita
 [VagrantからConoHaを使う](https://qiita.com/hironobu_s/items/8422a427fd5571747196)  
