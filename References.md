@@ -3,8 +3,8 @@
 ## Official document
 [ConoHa API Documantation](https://www.conoha.jp/docs/)  
 [FAQ | API](https://www.conoha.jp/faq/api/)  
-[APIを使用するためのトークンを取得する](https://www.conoha.jp/guide/apitokens.php)
-[オブジェクトストレージを使う(RESTful API [PHP] 編)](https://support.conoha.jp/v/objectstoragerestapi/)
+[APIを使用するためのトークンを取得する](https://www.conoha.jp/guide/apitokens.php)  
+[オブジェクトストレージを使う(RESTful API [PHP] 編)](https://support.conoha.jp/v/objectstoragerestapi/)  
 
 ## ConoHa API client examples
 [hironobu-s/vagrant-conoha](https://github.com/hironobu-s/vagrant-conoha)  
