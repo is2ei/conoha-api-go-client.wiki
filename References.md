@@ -13,6 +13,7 @@
 [hironobu-s/conoha-ojs](https://github.com/hironobu-s/conoha-ojs)  
 [hironobu-s/conoha-net](https://github.com/hironobu-s/conoha-net)  
 [miyabisun/conoha-cli](https://github.com/miyabisun/conoha-cli)  
+[shirakun/conohaDNS](https://github.com/shirakun/conohaDNS)  
 
 ## Golang API client examples
 [plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
