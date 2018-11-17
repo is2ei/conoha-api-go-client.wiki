@@ -19,7 +19,8 @@
 [plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
 [openstack/golang-client](https://github.com/openstack/golang-client)  
 [sethvargo/go-fastly](https://github.com/sethvargo/go-fastly)  
-[bndr/gojenkins](https://github.com/bndr/gojenkins)
+[bndr/gojenkins](https://github.com/bndr/gojenkins)  
+[andygrunwald/go-jira](https://github.com/andygrunwald/go-jira)  
 
 ## Golang CLI 
 [spf13/cobra](https://github.com/spf13/cobra)  
