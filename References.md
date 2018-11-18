@@ -22,12 +22,15 @@
 [bndr/gojenkins](https://github.com/bndr/gojenkins)  
 [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira)  
 
-## Golang CLI 
+## Golang CLI examples
 [spf13/cobra](https://github.com/spf13/cobra)  
 [urfave/cli](https://github.com/urfave/cli)  
 
 ## Go Documentation
 [Godoc: documenting Go code](https://blog.golang.org/godoc-documenting-go-code)
+
+## README examples
+[matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme)    
 
 ## Articles about ConoHa API 
 
