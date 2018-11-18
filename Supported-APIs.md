@@ -36,7 +36,7 @@
 - [VMプラン詳細取得](https://www.conoha.jp/docs/compute-get_flavors_detail.html)
   - [x] lib `ComputeFlavorsDetail`
   - [ ] CLI
-- [ ] [VMプラン詳細取得(アイテム指定)](https://www.conoha.jp/docs/compute-get_flavors_detail_specified.html)
+- [VMプラン詳細取得(アイテム指定)](https://www.conoha.jp/docs/compute-get_flavors_detail_specified.html)
   - [x] lib `ComputeFlavor`
   - [ ] CLI
 - [ ] [VM一覧取得](https://www.conoha.jp/docs/compute-get_vms_list.html) `$ conoha compute servers`
