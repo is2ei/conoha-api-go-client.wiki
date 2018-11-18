@@ -5,7 +5,9 @@
 - [バージョン情報取得](https://www.conoha.jp/docs/identity-get_version_list.html) 
   - [x] lib `conoha.IdentityVersions`
   - [x] CLI `$ conoha identity versions`
-- [x] [バージョン情報詳細取得](https://www.conoha.jp/docs/identity-get_version_detail.html) `$ conoha identity version`
+- [バージョン情報詳細取得](https://www.conoha.jp/docs/identity-get_version_detail.html) 
+  - [ ] lib `conoha.IdentityVersion`
+  - [ ] CLI `$ conoha identity version`
 - [x] [トークン発行](https://www.conoha.jp/docs/identity-post_tokens.html) `$ conoha token`
 
 ## Account(Billing) API v1
