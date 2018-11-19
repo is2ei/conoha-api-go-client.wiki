@@ -10,7 +10,7 @@
   - [x] CLI `$ conoha identity version`
 - [トークン発行](https://www.conoha.jp/docs/identity-post_tokens.html) 
   - [x] lib `IdentityToken`
-  - [x] `$ conoha token`
+  - [x] CLI `$ conoha token`
 
 ## Account(Billing) API v1
 
