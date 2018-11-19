@@ -45,7 +45,10 @@
 - [ ] [VM追加](https://www.conoha.jp/docs/compute-create_vm.html) `$ conoha compute server add`
 - [ ] [VM削除](https://www.conoha.jp/docs/compute-delete_vm.html) `$ conoha compute server delete`
 - [ ] [VM起動](https://www.conoha.jp/docs/compute-power_on_vm.html)
-- [ ] [VM再起動](https://www.conoha.jp/docs/compute-reboot_vm.html)
+- [VM再起動](https://www.conoha.jp/docs/compute-reboot_vm.html)
+  - [x] lib `RebootComputeServer`
+  - [ ] CLI
+
 - [ ] [VM強制停止](https://www.conoha.jp/docs/compute-stop_forcibly_vm.html)
 - [ ] [VM通常停止](https://www.conoha.jp/docs/compute-stop_cleanly_vm.html)
 - [ ] [OS再インストール](https://www.conoha.jp/docs/compute-re_install.html)
