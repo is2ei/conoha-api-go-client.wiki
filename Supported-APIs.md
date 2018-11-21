@@ -33,7 +33,9 @@
 - [バージョン情報取得](https://www.conoha.jp/docs/compute-get_version_list.html) 
   - [x] lib `ComputeVersions`
   - [x] CLI `$ conoha compute versions`
-- [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/compute-get_version_detail.html) `$ conoha compute versions`
+- [バージョン情報詳細取得](https://www.conoha.jp/docs/compute-get_version_detail.html) 
+  - [x] lib `ComputeVersion`
+  - [x] CLI `$ conoha compute version`
 - [ ] [VMプラン一覧取得](https://www.conoha.jp/docs/compute-get_flavors_list.html) `$ conoha compute flavors`
 - [VMプラン詳細取得](https://www.conoha.jp/docs/compute-get_flavors_detail.html)
   - [x] lib `ComputeFlavorsDetail`
