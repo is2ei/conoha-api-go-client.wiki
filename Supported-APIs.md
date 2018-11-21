@@ -45,6 +45,8 @@
 - [ ] [VM追加](https://www.conoha.jp/docs/compute-create_vm.html) `$ conoha compute server add`
 - [ ] [VM削除](https://www.conoha.jp/docs/compute-delete_vm.html) `$ conoha compute server delete`
 - [ ] [VM起動](https://www.conoha.jp/docs/compute-power_on_vm.html)
+  - [ ] lib `StartComputeServer`
+  - [ ] CLI
 - [VM再起動](https://www.conoha.jp/docs/compute-reboot_vm.html)
   - [x] lib `RebootComputeServer`
   - [ ] CLI
