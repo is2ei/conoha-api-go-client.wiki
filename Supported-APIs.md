@@ -58,6 +58,8 @@
   - [x] lib `ForceShutdownServer`
   - [ ] CLI
 - [ ] [VM通常停止](https://www.conoha.jp/docs/compute-stop_cleanly_vm.html)
+  - [x] lib `StopComputeServer`
+  - [ ] CLI
 - [ ] [OS再インストール](https://www.conoha.jp/docs/compute-re_install.html)
 - [ ] [VMリサイズ](https://www.conoha.jp/docs/compute-vm_resize.html)
 - [ ] [VMリサイズ（confirm）](https://www.conoha.jp/docs/compute-vm_resize_confirm.html)
