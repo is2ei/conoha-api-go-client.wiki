@@ -31,8 +31,8 @@
 ## Compute API v2
 
 - [バージョン情報取得](https://www.conoha.jp/docs/compute-get_version_list.html) 
-  - [ ] lib `ComputeVersions`
-  - [ ] CLI `$ conoha compute versions`
+  - [x] lib `ComputeVersions`
+  - [x] CLI `$ conoha compute versions`
 - [ ] [バージョン情報詳細取得](https://www.conoha.jp/docs/compute-get_version_detail.html) `$ conoha compute versions`
 - [ ] [VMプラン一覧取得](https://www.conoha.jp/docs/compute-get_flavors_list.html) `$ conoha compute flavors`
 - [VMプラン詳細取得](https://www.conoha.jp/docs/compute-get_flavors_detail.html)
