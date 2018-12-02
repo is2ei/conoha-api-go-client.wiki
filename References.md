@@ -16,11 +16,13 @@
 [shirakun/conohaDNS](https://github.com/shirakun/conohaDNS)  
 
 ## Golang API client examples
+[ChimeraCoder/anaconda](https://github.com/ChimeraCoder/anaconda) 
+[digitalocean/godo](https://github.com/digitalocean/godo)  
+[andygrunwald/go-jira](https://github.com/andygrunwald/go-jira)  
 [plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
 [openstack/golang-client](https://github.com/openstack/golang-client)  
 [sethvargo/go-fastly](https://github.com/sethvargo/go-fastly)  
 [bndr/gojenkins](https://github.com/bndr/gojenkins)  
-[andygrunwald/go-jira](https://github.com/andygrunwald/go-jira)  
 
 ## Golang CLI examples
 [spf13/cobra](https://github.com/spf13/cobra)  
