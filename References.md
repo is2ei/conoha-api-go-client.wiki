@@ -16,7 +16,7 @@
 [shirakun/conohaDNS](https://github.com/shirakun/conohaDNS)  
 
 ## Golang API client examples
-[ChimeraCoder/anaconda](https://github.com/ChimeraCoder/anaconda) 
+[ChimeraCoder/anaconda](https://github.com/ChimeraCoder/anaconda)  
 [digitalocean/godo](https://github.com/digitalocean/godo)  
 [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira)  
 [plouc/go-gitlab-client](https://github.com/plouc/go-gitlab-client)  
