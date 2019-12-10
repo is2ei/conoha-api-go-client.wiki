@@ -30,7 +30,8 @@
 [urfave/cli](https://github.com/urfave/cli)  
 
 ## Go Documentation
-[Godoc: documenting Go code](https://blog.golang.org/godoc-documenting-go-code)
+[Godoc: documenting Go code](https://blog.golang.org/godoc-documenting-go-code)  
+[Using Go Modules - The Go Blog](https://blog.golang.org/using-go-modules)
 
 ## README examples
 [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme)    
@@ -76,7 +77,6 @@
 
 ### SlideShare
 [パブリッククラウドConoHaを使ってOpenStack APIを理解する](https://www.slideshare.net/hironobusaitoh/conohaopenstack-api)
-
 
 ## Misc
 
