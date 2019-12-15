@@ -33,6 +33,7 @@
   - [Using Go Modules - The Go Blog](https://blog.golang.org/using-go-modules)
   - [Migrating to Go Modules - The Go Blog](https://blog.golang.org/migrating-to-go-modules)
   - [Publishing Go Modules - The Go Blog](https://blog.golang.org/publishing-go-modules)
+  - [Go Modules: v2 and Beyond - The Go Blog](https://blog.golang.org/v2-go-modules)
 
 ## README examples
 [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme)    
