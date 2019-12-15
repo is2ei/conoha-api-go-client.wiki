@@ -29,7 +29,7 @@
 
 ## Go Documentation
 [Godoc: documenting Go code](https://blog.golang.org/godoc-documenting-go-code)  
-[Using Go Modules - The Go Blog](https://blog.golang.org/using-go-modules)
+[Using Go Modules - The Go Blog](https://blog.golang.org/using-go-modules)  
 [Migrating to Go Modules - The Go Blog](https://blog.golang.org/migrating-to-go-modules)
 
 ## README examples
