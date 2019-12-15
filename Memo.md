@@ -30,9 +30,9 @@
 ## Go Documentation
 - [Godoc: documenting Go code](https://blog.golang.org/godoc-documenting-go-code)
 - Go Modules
- - [Using Go Modules - The Go Blog](https://blog.golang.org/using-go-modules)
- - [Migrating to Go Modules - The Go Blog](https://blog.golang.org/migrating-to-go-modules)
- - [Publishing Go Modules - The Go Blog](https://blog.golang.org/publishing-go-modules)
+  - [Using Go Modules - The Go Blog](https://blog.golang.org/using-go-modules)
+  - [Migrating to Go Modules - The Go Blog](https://blog.golang.org/migrating-to-go-modules)
+  - [Publishing Go Modules - The Go Blog](https://blog.golang.org/publishing-go-modules)
 
 ## README examples
 [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme)    
